@@ -1,0 +1,14 @@
+{
+  "run_label": "2026-12-24T1104",
+  "run_id": "51571453424",
+  "ts": "2026-12-24T12:04:50.758838Z",
+  "total": 0,
+  "completed": 0,
+  "failed": 0,
+  "unknown": 0,
+  "shards_seen": 20,
+  "high_quality": [],
+  "top_pf": [],
+  "top_sharpe": [],
+  "all_rows": []
+}
